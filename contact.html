@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <title>Bouhamed Ali — Contact</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+    <script type="text/javascript" src="js/script.js"></script>
+</head>
+<body>
+
+    <header>
+        <div class="entete-contenu">
+            <h1>Me Contacter</h1>
+            <p>Envoyez-moi un message pour toute question ou collaboration</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="parcours.html">Parcours</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="stages.html">Stages</a></li>
+            <li><a href="evenements.html">Événements</a></li>
+            <li><a href="matieres.html">Matières</a></li>
+            <li><a href="passions.html">Passions</a></li>
+            <li><a href="quiz.html">Quizz</a></li>
+            <li><a href="contact.html" class="actif">Contact</a></li>
+            <li><a href="temoignage.html">Témoignage</a></li>
+        </ul>
+    </nav>
+
+    <section class="conteneur">
+        <article class="carte">
+            <h2>Envoyer un e-mail</h2>
+            <div id="alerte-contact"></div>
+            <form name="formContact" action="mailto:bouhameda481@gmail.com" method="post" onsubmit="return verifierContact()">
+                <div class="champ">
+                    <label for="nom">Nom</label><br />
+                    <input type="text" id="nom" name="nom" placeholder="Votre nom complet" required />
+                </div>
+                <div class="champ">
+                    <label for="email">E-mail</label><br />
+                    <input type="email" id="email" name="email" placeholder="exemple@domaine.com" required />
+                </div>
+                <div class="champ">
+                    <label for="message">Message</label><br />
+                    <textarea id="message" name="message" rows="5" cols="40" placeholder="Écrivez votre message ici..." required></textarea>
+                </div>
+                <div class="actions">
+                    <input type="submit" value="Envoyer" />
+                    <input type="reset" value="Effacer" />
+                </div>
+            </form>
+        </article>
+    </section>
+
+    <footer>
+        <p>2026-2027 · Bouhamed Ali — IIT</p>
+    </footer>
+
+</body>
+</html>

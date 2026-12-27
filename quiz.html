@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <title>Bouhamed Ali — Quizz</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+    <script type="text/javascript" src="js/script.js"></script>
+</head>
+<body onload="initialiserPage()">
+
+    <header>
+        <div class="entete-contenu">
+            <h1>Quizz sur le Web</h1>
+            <p>Testez vos connaissances sur HTML, CSS et JavaScript</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="parcours.html">Parcours</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="stages.html">Stages</a></li>
+            <li><a href="evenements.html">Événements</a></li>
+            <li><a href="matieres.html">Matières</a></li>
+            <li><a href="passions.html">Passions</a></li>
+            <li><a href="quiz.html" class="actif">Quizz</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="temoignage.html">Témoignage</a></li>
+        </ul>
+    </nav>
+
+    <section class="conteneur">
+        <article class="carte">
+            <h2>Répondez aux 10 questions</h2>
+
+            <form name="formQuiz" id="form-quiz">
+                <div class="question-bloc">
+                    <p><strong>1. Que signifie HTML ?</strong></p>
+                    <input type="radio" name="q1" id="q1a" value="a" />
+                    <label for="q1a">HyperText Markup Language</label><br />
+                    <input type="radio" name="q1" id="q1b" value="b" />
+                    <label for="q1b">High Text Machine Language</label>
+                </div>
+
+                <div class="question-bloc">
+                    <p><strong>2. Que signifie HTTP ?</strong></p>
+                    <input type="radio" name="q2" id="q2a" value="a" />
+                    <label for="q2a">HyperText Transfer Protocol</label><br />
+                    <input type="radio" name="q2" id="q2b" value="b" />
+                    <label for="q2b">Home Tool Text Program</label>
+                </div>
+
+                <div class="question-bloc">
+                    <p><strong>3. Quelle balise crée un lien en HTML ?</strong></p>
+                    <input type="radio" name="q3" id="q3a" value="a" />
+                    <label for="q3a">&lt;p&gt;</label><br />
+                    <input type="radio" name="q3" id="q3b" value="b" />
+                    <label for="q3b">&lt;a&gt;</label>
+                </div>
+
+                <div class="question-bloc">
+                    <p><strong>4. Quelle balise crée un menu de navigation ?</strong></p>
+                    <input type="radio" name="q4" id="q4a" value="a" />
+                    <label for="q4a">&lt;nav&gt;</label><br />
+                    <input type="radio" name="q4" id="q4b" value="b" />
+                    <label for="q4b">&lt;footer&gt;</label>
+                </div>
+
+                <div class="question-bloc">
+                    <p><strong>5. Quel attribut fusionne des colonnes dans un tableau ?</strong></p>
+                    <input type="radio" name="q5" id="q5a" value="a" />
+                    <label for="q5a">rowspan</label><br />
+                    <input type="radio" name="q5" id="q5b" value="b" />
+                    <label for="q5b">colspan</label>
+                </div>
+
+                <div class="question-bloc">
+                    <p><strong>6. Quelle propriété CSS change la couleur du texte ?</strong></p>
+                    <input type="radio" name="q6" id="q6a" value="a" />
+                    <label for="q6a">color</label><br />
+                    <input type="radio" name="q6" id="q6b" value="b" />
+                    <label for="q6b">background-color</label>
+                </div>
+
+                <div class="question-bloc">
+                    <p><strong>7. Quel sélecteur CSS cible un attribut id ?</strong></p>
+                    <input type="radio" name="q7" id="q7a" value="a" />
+                    <label for="q7a">.monId</label><br />
+                    <input type="radio" name="q7" id="q7b" value="b" />
+                    <label for="q7b">#monId</label>
+                </div>
+
+                <div class="question-bloc">
+                    <p><strong>8. Quelle propriété CSS définit la marge intérieure ?</strong></p>
+                    <input type="radio" name="q8" id="q8a" value="a" />
+                    <label for="q8a">padding</label><br />
+                    <input type="radio" name="q8" id="q8b" value="b" />
+                    <label for="q8b">margin</label>
+                </div>
+
+                <div class="question-bloc">
+                    <p><strong>9. Quelle fonction JavaScript affiche une boîte de message ?</strong></p>
+                    <input type="radio" name="q9" id="q9a" value="a" />
+                    <label for="q9a">alert()</label><br />
+                    <input type="radio" name="q9" id="q9b" value="b" />
+                    <label for="q9b">parseInt()</label>
+                </div>
+
+                <div class="question-bloc">
+                    <p><strong>10. Quelle méthode récupère une balise HTML par son id en JS ?</strong></p>
+                    <input type="radio" name="q10" id="q10a" value="a" />
+                    <label for="q10a">document.write()</label><br />
+                    <input type="radio" name="q10" id="q10b" value="b" />
+                    <label for="q10b">document.getElementById()</label>
+                </div>
+
+                <div class="actions">
+                    <input type="button" id="btn-valider" value="Valider" />
+                    <input type="reset" id="btn-effacer" value="Effacer" />
+                </div>
+            </form>
+
+            <div id="resultat"></div>
+        </article>
+    </section>
+
+    <footer>
+        <p>2026-2027 · Bouhamed Ali — IIT</p>
+    </footer>
+
+</body>
+</html>
